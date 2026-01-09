@@ -1,0 +1,7 @@
+# Ignore all *.txt files
+
+notes.txt
+.DS_Store
+.AppleDouble
+.LSOverride
+*.log
